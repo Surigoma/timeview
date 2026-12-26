@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 
-FROM node:26.15.0-alpine3.24@sha256:5ad993aa6dbdfde1ee44f2e9d3cfba127e9985815965d4269b7ade77b54a8392 AS web-build
+FROM node:26.15.1-alpine3.24@sha256:dd6f241b9c59c6b93629e3b597f4581a834bce342b9834a68cd6cb264abe113f AS web-build
 # npm 12.2.1 still bundles vulnerable undici/ip-address versions. Patch only
 # those build-time packages until npm ships their fixes (CVE-2026-109869,
 # CVE-2026-109924 and CVE-2026-111997).
