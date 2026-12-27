@@ -23,7 +23,7 @@
     "oxlint": "1.98.0",
     "prettier": "3.10.3",
     "typescript": "7.0.2",
-    "vite": "8.4.4"
+    "vite": "8.4.5"
   },
   "overrides": {
     "source-map-js": "1.2.2"
